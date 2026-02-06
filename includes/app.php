@@ -2,9 +2,9 @@
 /**
  * App URL helpers
  *
- * Set APP_BASE_PATH for deployments:
- * - "" (empty) when deployed at site root
- * - "/online-voting" when deployed under a subfolder
+ * By default, URLs are generated under "/online-voting" (typical XAMPP setup).
+ * If you host the app at the site root or under a different subfolder, you can
+ * override this by setting the APP_BASE_PATH environment variable.
  */
 
 function app_base_path(): string
