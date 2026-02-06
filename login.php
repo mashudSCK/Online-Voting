@@ -120,13 +120,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         </button>
                     </form>
 
-                    <div class="demo-credentials alert-info" data-persist="true" style="margin-top: 1.5rem;">
-                        <strong>Demo credentials (public visitors)</strong><br>
-                        Admin: <strong>demo_admin</strong> / <strong>demo1234</strong><br>
-                        Officer: <strong>demo_officer</strong> / <strong>demo1234</strong><br>
-                        Student: <strong>demo_student</strong> / <strong>demo1234</strong>
-                    </div>
-
                     <div style="text-align: center; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #E5E7EB;">
                         <p style="color: #6B7280; margin-bottom: 0.5rem;">Don't have an account?</p>
                         <a href="<?php echo htmlspecialchars(app_url('/register.php')); ?>" style="color: #4F46E5; text-decoration: none; font-weight: 600;">

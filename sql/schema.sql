@@ -144,15 +144,6 @@ INSERT INTO users (username, password, full_name, email, role, student_id, campu
 ('student5', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'Sofia Ramos', 'sofia.ramos@sksu.edu.ph', 'student', '2021-00005', 'Isulan', TRUE, 'active');
 -- Default password: password
 
--- Demo accounts for public portfolio deployments
--- Demo password: demo1234
-INSERT INTO users (username, password, full_name, email, role, organization_id, email_verified, status) VALUES
-('demo_admin', '$2y$10$k.mMCJfoCwDFoEubqeaCaua826fyZh7/0mKePtI86.Lr851zXkc.G', 'Demo Administrator', 'demo.admin@sksu.edu.ph', 'admin', NULL, TRUE, 'active'),
-('demo_officer', '$2y$10$k.mMCJfoCwDFoEubqeaCaua826fyZh7/0mKePtI86.Lr851zXkc.G', 'Demo Officer', 'demo.officer@sksu.edu.ph', 'officer', 4, TRUE, 'active');
-
-INSERT INTO users (username, password, full_name, email, role, student_id, campus, email_verified, status) VALUES
-('demo_student', '$2y$10$k.mMCJfoCwDFoEubqeaCaua826fyZh7/0mKePtI86.Lr851zXkc.G', 'Demo Student', 'demo.student@sksu.edu.ph', 'student', 'DEMO-00001', 'Isulan', TRUE, 'active');
-
 -- Insert sample election
 INSERT INTO elections (organization_id, election_title, description, start_datetime, end_datetime, status, created_by) VALUES
 (1, 'SSC General Elections 2025', 'Annual election for Supreme Student Council officers', '2025-12-20 08:00:00', '2025-12-20 17:00:00', 'upcoming', 2);
